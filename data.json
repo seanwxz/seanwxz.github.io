@@ -1,0 +1,870 @@
+{
+  "version": 2,
+  "rev": 56,
+  "updatedAt": "2026-11-23T08:18:23.377Z",
+  "settings": {
+    "theme": "light",
+    "density": "cozy",
+    "accent": "aurora",
+    "layout": "grid",
+    "openNew": true,
+    "favicons": true,
+    "effects": true,
+    "name": "管理员",
+    "engine": "bing",
+    "serverUrl": "./data.json",
+    "saveUrl": "./api/data",
+    "syncInterval": 6
+  },
+  "groups": [
+    {
+      "id": "mwj1boexjxxt5o",
+      "name": "远程链接",
+      "color": "#22d3ee",
+      "collapsed": false
+    },
+    {
+      "id": "dev",
+      "name": "开发",
+      "color": "#22d3ee",
+      "collapsed": false
+    },
+    {
+      "id": "ops",
+      "name": "自托管",
+      "color": "#14b8a6",
+      "collapsed": false
+    },
+    {
+      "id": "design",
+      "name": "设计",
+      "color": "#e879f9",
+      "collapsed": false
+    },
+    {
+      "id": "read",
+      "name": "阅读",
+      "color": "#5aa7ff",
+      "collapsed": false
+    },
+    {
+      "id": "media",
+      "name": "影音",
+      "color": "#ff5d6c",
+      "collapsed": false
+    },
+    {
+      "id": "tools",
+      "name": "工具",
+      "color": "#3ddc97",
+      "collapsed": false
+    },
+    {
+      "id": "life",
+      "name": "生活",
+      "color": "#ffb224",
+      "collapsed": false
+    },
+    {
+      "id": "inbox",
+      "name": "收件箱",
+      "color": "#8fa3b0",
+      "collapsed": false
+    }
+  ],
+  "links": [
+    {
+      "id": "mwszuexdvbpuv1",
+      "type": "rdp",
+      "rdp": {
+        "host": "192.168.254.202",
+        "port": 3389,
+        "user": "administrator",
+        "password": "Aa111111",
+        "admin": false,
+        "cleanCred": true
+      },
+      "title": "192.168.254.202",
+      "url": "rdp://administrator@192.168.254.202",
+      "desc": "",
+      "groupId": "dev",
+      "tags": [],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdk2ckue",
+      "type": "url",
+      "rdp": null,
+      "title": "GitHub",
+      "url": "https://github.com/",
+      "desc": "代码托管与开源社区",
+      "groupId": "dev",
+      "tags": [
+        "开发",
+        "开源"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdjp3rjn",
+      "type": "url",
+      "rdp": null,
+      "title": "ChatGPT",
+      "url": "https://chatgpt.com/",
+      "desc": "OpenAI 智能助手",
+      "groupId": "dev",
+      "tags": [
+        "AI",
+        "每日"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdkkj5dd",
+      "type": "url",
+      "rdp": null,
+      "title": "Claude",
+      "url": "https://claude.ai/",
+      "desc": "Anthropic 智能助手",
+      "groupId": "dev",
+      "tags": [
+        "AI"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdnc4139",
+      "type": "url",
+      "rdp": null,
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/",
+      "desc": "Web 技术权威文档",
+      "groupId": "dev",
+      "tags": [
+        "前端",
+        "文档"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdoh74r6",
+      "type": "url",
+      "rdp": null,
+      "title": "Stack Overflow",
+      "url": "https://stackoverflow.com/",
+      "desc": "程序员问答社区",
+      "groupId": "dev",
+      "tags": [
+        "开发",
+        "问答"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdk1nwrb",
+      "type": "url",
+      "rdp": null,
+      "title": "Can I Use",
+      "url": "https://caniuse.com/",
+      "desc": "浏览器兼容性查询",
+      "groupId": "dev",
+      "tags": [
+        "前端",
+        "文档"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdnmy73n",
+      "type": "url",
+      "rdp": null,
+      "title": "Regex101",
+      "url": "https://regex101.com/",
+      "desc": "正则表达式调试器",
+      "groupId": "dev",
+      "tags": [
+        "工具",
+        "开发"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdka5rkq",
+      "type": "url",
+      "rdp": null,
+      "title": "V2EX",
+      "url": "https://www.v2ex.com/",
+      "desc": "创意工作者社区",
+      "groupId": "dev",
+      "tags": [
+        "社区",
+        "摸鱼"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexd84leeo",
+      "type": "url",
+      "rdp": null,
+      "title": "Hoppscotch",
+      "url": "https://hoppscotch.io/",
+      "desc": "开源 API 调试工具",
+      "groupId": "dev",
+      "tags": [
+        "开发",
+        "工具"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexd3thb26",
+      "type": "url",
+      "rdp": null,
+      "title": "JSON Crack",
+      "url": "https://jsoncrack.com/",
+      "desc": "JSON 数据可视化",
+      "groupId": "dev",
+      "tags": [
+        "工具",
+        "前端"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdheosrp",
+      "type": "url",
+      "rdp": null,
+      "title": "OpenWrt",
+      "url": "http://192.168.1.1/",
+      "desc": "路由器管理后台",
+      "groupId": "ops",
+      "tags": [
+        "网络",
+        "自托管"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdmpb0ff",
+      "type": "url",
+      "rdp": null,
+      "title": "群晖 DSM",
+      "url": "http://192.168.1.10:5000/",
+      "desc": "NAS 管理后台",
+      "groupId": "ops",
+      "tags": [
+        "自托管",
+        "NAS"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexds9o6kv",
+      "type": "url",
+      "rdp": null,
+      "title": "Jellyfin",
+      "url": "http://192.168.1.10:8096/",
+      "desc": "家庭媒体库，电影与剧集",
+      "groupId": "ops",
+      "tags": [
+        "自托管",
+        "影音"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdgwe3c6",
+      "type": "url",
+      "rdp": null,
+      "title": "qBittorrent",
+      "url": "http://192.168.1.10:8081/",
+      "desc": "下载机 WebUI",
+      "groupId": "ops",
+      "tags": [
+        "自托管",
+        "下载"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdicwgin",
+      "type": "url",
+      "rdp": null,
+      "title": "Home Assistant",
+      "url": "http://192.168.1.10:8123/",
+      "desc": "全屋智能中枢",
+      "groupId": "ops",
+      "tags": [
+        "自托管",
+        "智能家居"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexd5us1vn",
+      "type": "url",
+      "rdp": null,
+      "title": "Uptime Kuma",
+      "url": "http://192.168.1.10:3001/",
+      "desc": "服务可用性监控面板",
+      "groupId": "ops",
+      "tags": [
+        "自托管",
+        "监控"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdswq133",
+      "type": "url",
+      "rdp": null,
+      "title": "AList",
+      "url": "http://192.168.1.10:5244/",
+      "desc": "多网盘聚合挂载",
+      "groupId": "ops",
+      "tags": [
+        "自托管",
+        "网盘"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexd69q6gs",
+      "type": "url",
+      "rdp": null,
+      "title": "Pi-hole",
+      "url": "http://192.168.1.10:8082/",
+      "desc": "全屋广告过滤 DNS",
+      "groupId": "ops",
+      "tags": [
+        "自托管",
+        "网络"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexduak7es",
+      "type": "url",
+      "rdp": null,
+      "title": "Figma",
+      "url": "https://www.figma.com/",
+      "desc": "界面设计与协作",
+      "groupId": "design",
+      "tags": [
+        "设计",
+        "协作"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexd28ah8w",
+      "type": "url",
+      "rdp": null,
+      "title": "Dribbble",
+      "url": "https://dribbble.com/",
+      "desc": "设计灵感社区",
+      "groupId": "design",
+      "tags": [
+        "设计",
+        "灵感"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexd9qeq7u",
+      "type": "url",
+      "rdp": null,
+      "title": "Behance",
+      "url": "https://www.behance.net/",
+      "desc": "Adobe 创意作品平台",
+      "groupId": "design",
+      "tags": [
+        "设计",
+        "灵感"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdzegt9f",
+      "type": "url",
+      "rdp": null,
+      "title": "Iconfont",
+      "url": "https://www.iconfont.cn/",
+      "desc": "阿里巴巴矢量图标库",
+      "groupId": "design",
+      "tags": [
+        "设计",
+        "图标"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexd34gqbh",
+      "type": "url",
+      "rdp": null,
+      "title": "Coolors",
+      "url": "https://coolors.co/",
+      "desc": "配色方案生成器",
+      "groupId": "design",
+      "tags": [
+        "设计",
+        "配色"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdbsdq2q",
+      "type": "url",
+      "rdp": null,
+      "title": "Unsplash",
+      "url": "https://unsplash.com/",
+      "desc": "免费高清摄影图库",
+      "groupId": "design",
+      "tags": [
+        "设计",
+        "素材"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexd3gqeoz",
+      "type": "url",
+      "rdp": null,
+      "title": "少数派",
+      "url": "https://sspai.com/",
+      "desc": "高效工作与品质生活",
+      "groupId": "read",
+      "tags": [
+        "阅读",
+        "每日"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexd0rooth",
+      "type": "url",
+      "rdp": null,
+      "title": "知乎",
+      "url": "https://www.zhihu.com/",
+      "desc": "有问题就会有答案",
+      "groupId": "read",
+      "tags": [
+        "阅读",
+        "问答",
+        "摸鱼"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdk2fth5",
+      "type": "url",
+      "rdp": null,
+      "title": "掘金",
+      "url": "https://juejin.cn/",
+      "desc": "开发者技术社区",
+      "groupId": "read",
+      "tags": [
+        "阅读",
+        "开发"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdj0ise1",
+      "type": "url",
+      "rdp": null,
+      "title": "Hacker News",
+      "url": "https://news.ycombinator.com/",
+      "desc": "全球科技资讯风向标",
+      "groupId": "read",
+      "tags": [
+        "阅读",
+        "资讯"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdnqm6jy",
+      "type": "url",
+      "rdp": null,
+      "title": "Product Hunt",
+      "url": "https://www.producthunt.com/",
+      "desc": "每日新产品发现",
+      "groupId": "read",
+      "tags": [
+        "阅读",
+        "资讯"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexd8fdnxo",
+      "type": "url",
+      "rdp": null,
+      "title": "阮一峰周刊",
+      "url": "https://www.ruanyifeng.com/blog/",
+      "desc": "科技爱好者周刊",
+      "groupId": "read",
+      "tags": [
+        "阅读",
+        "学习"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexd4lg6mx",
+      "type": "url",
+      "rdp": null,
+      "title": "哔哩哔哩",
+      "url": "https://www.bilibili.com/",
+      "desc": "干杯 ~ (゜-゜)つロ",
+      "groupId": "media",
+      "tags": [
+        "影音",
+        "每日",
+        "摸鱼"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdt3hurs",
+      "type": "url",
+      "rdp": null,
+      "title": "YouTube",
+      "url": "https://www.youtube.com/",
+      "desc": "全球视频平台",
+      "groupId": "media",
+      "tags": [
+        "影音",
+        "学习"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdmrovr8",
+      "type": "url",
+      "rdp": null,
+      "title": "Spotify",
+      "url": "https://open.spotify.com/",
+      "desc": "流媒体音乐",
+      "groupId": "media",
+      "tags": [
+        "影音",
+        "音乐"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdtep5qg",
+      "type": "url",
+      "rdp": null,
+      "title": "网易云音乐",
+      "url": "https://music.163.com/",
+      "desc": "发现好音乐",
+      "groupId": "media",
+      "tags": [
+        "影音",
+        "音乐"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdgu9t4g",
+      "type": "url",
+      "rdp": null,
+      "title": "IMDb",
+      "url": "https://www.imdb.com/",
+      "desc": "电影资料数据库",
+      "groupId": "media",
+      "tags": [
+        "影音",
+        "资料"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdq45b1a",
+      "type": "url",
+      "rdp": null,
+      "title": "DeepL",
+      "url": "https://www.deepl.com/",
+      "desc": "最自然的机器翻译",
+      "groupId": "tools",
+      "tags": [
+        "工具",
+        "翻译",
+        "每日"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexd5k54he",
+      "type": "url",
+      "rdp": null,
+      "title": "Excalidraw",
+      "url": "https://excalidraw.com/",
+      "desc": "手绘风在线白板",
+      "groupId": "tools",
+      "tags": [
+        "工具",
+        "白板"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdh7q3lz",
+      "type": "url",
+      "rdp": null,
+      "title": "TinyPNG",
+      "url": "https://tinypng.com/",
+      "desc": "图片智能压缩",
+      "groupId": "tools",
+      "tags": [
+        "工具",
+        "压缩"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdxno2lx",
+      "type": "url",
+      "rdp": null,
+      "title": "Carbon",
+      "url": "https://carbon.now.sh/",
+      "desc": "代码截图美化",
+      "groupId": "tools",
+      "tags": [
+        "工具",
+        "代码"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdhe88da",
+      "type": "url",
+      "rdp": null,
+      "title": "IT-Tools",
+      "url": "https://it-tools.tech/",
+      "desc": "开发者在线工具集合",
+      "groupId": "tools",
+      "tags": [
+        "工具",
+        "效率"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdvmhaod",
+      "type": "url",
+      "rdp": null,
+      "title": "淘宝",
+      "url": "https://www.taobao.com/",
+      "desc": "万能的淘宝",
+      "groupId": "life",
+      "tags": [
+        "生活",
+        "购物"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdqpvf5z",
+      "type": "url",
+      "rdp": null,
+      "title": "京东",
+      "url": "https://www.jd.com/",
+      "desc": "多快好省",
+      "groupId": "life",
+      "tags": [
+        "生活",
+        "购物"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexd2p2iqt",
+      "type": "url",
+      "rdp": null,
+      "title": "什么值得买",
+      "url": "https://www.smzdm.com/",
+      "desc": "消费决策参考",
+      "groupId": "life",
+      "tags": [
+        "生活",
+        "购物",
+        "摸鱼"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexd9amjpu",
+      "type": "url",
+      "rdp": null,
+      "title": "下厨房",
+      "url": "https://www.xiachufang.com/",
+      "desc": "菜谱与烹饪灵感",
+      "groupId": "life",
+      "tags": [
+        "生活",
+        "美食",
+        "学习"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdp4cwtv",
+      "type": "url",
+      "rdp": null,
+      "title": "高德地图",
+      "url": "https://www.amap.com/",
+      "desc": "导航与路况",
+      "groupId": "life",
+      "tags": [
+        "生活",
+        "出行",
+        "工具"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexd0k0ms0",
+      "type": "url",
+      "rdp": null,
+      "title": "12306",
+      "url": "https://www.12306.cn/",
+      "desc": "铁路购票官方",
+      "groupId": "life",
+      "tags": [
+        "生活",
+        "出行"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexd279jwy",
+      "type": "url",
+      "rdp": null,
+      "title": "Awesome Self-Hosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "desc": "自托管软件清单，待挑选部署",
+      "groupId": "inbox",
+      "tags": [
+        "收藏",
+        "待整理"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    },
+    {
+      "id": "mwszuexdf60x9l",
+      "type": "url",
+      "rdp": null,
+      "title": "FreshRSS",
+      "url": "https://freshrss.org/",
+      "desc": "RSS 阅读器，评估是否部署",
+      "groupId": "inbox",
+      "tags": [
+        "待整理"
+      ],
+      "pinned": false,
+      "createdAt": 1795421903377,
+      "updatedAt": 1795421903377
+    }
+  ],
+  "views": []
+}
